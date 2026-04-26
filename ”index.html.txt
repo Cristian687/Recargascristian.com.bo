@@ -1,0 +1,142 @@
+“QuickEdit”
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cristian Store FF</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(black, #0f172a);
+    color: white;
+    text-align: center;
+}
+
+header {
+    padding: 20px;
+    background: #111827;
+}
+
+header h1 {
+    color: #22c55e;
+}
+
+.banner {
+    background: #22c55e;
+    color: black;
+    padding: 8px;
+    font-weight: bold;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    padding: 20px;
+}
+
+.card {
+    background: #1f2937;
+    padding: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.precio-antiguo {
+    text-decoration: line-through;
+    color: #aaa;
+}
+
+.precio-nuevo {
+    color: #22c55e;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px;
+    background: #22c55e;
+    color: black;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.qr-section {
+    background: #111827;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.qr-section img {
+    width: 250px;
+    border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>💎 CRISTIAN STORE FF</h1>
+    <p>Recargas seguras y rápidas</p>
+</header>
+
+<div class="banner">
+🔥 DESCUENTO ESPECIAL EN PAQUETE GRANDE 🔥
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <h2>💎 100 Diamantes</h2>
+        <p>10 Bs</p>
+        <a class="btn" href="https://wa.me/59164861677?text=Quiero%20100%20diamantes">Comprar</a>
+    </div>
+
+    <div class="card">
+        <h2>💎 310 Diamantes</h2>
+        <p>30 Bs</p>
+        <a class="btn" href="https://wa.me/59164861677?text=Quiero%20310%20diamantes">Comprar</a>
+    </div>
+
+    <div class="card">
+        <h2>💎 520 Diamantes</h2>
+        <p>50 Bs</p>
+        <a class="btn" href="https://wa.me/59164861677?text=Quiero%20520%20diamantes">Comprar</a>
+    </div>
+
+    <div class="card">
+        <h2>💎 1060 Diamantes</h2>
+        
+        <p class="precio-antiguo">95 Bs</p>
+        <p class="precio-nuevo">🔥 90.25 Bs</p>
+
+        <a class="btn" href="https://wa.me/59164861677?text=Quiero%201060%20diamantes%20con%20descuento">Comprar</a>
+    </div>
+
+</div>
+
+<div class="qr-section">
+    <h2>💳 Paga con QR png
+    <p>Escanea y envía el comprobante por WhatsApp</p>
+
+    <img src="qr.png" alt="QR de pago">
+
+    <br><br>
+
+    <a class="btn" href="https://wa.me/59164861677?text=Ya%20pague%20te%20envio%20mi%20comprobante">Enviar comprobante</a>
+</div>
+
+</body>
+</html>
